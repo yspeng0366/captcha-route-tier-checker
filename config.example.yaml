@@ -1,0 +1,19 @@
+# Example evidence record shape only -- every value below is an
+# illustrative placeholder, not a real task report. This file is
+# documentation only: the checker does not load it, and editing it
+# does not change the checker's example limits. Pass only the
+# evidence fields below to check(); extra fields are rejected.
+site_class: standard            # example: d_class|standard
+challenge_type: turnstile_embedded  # example: turnstile_embedded|cloudflare_fullpage|slider|image|recaptcha|email_code|sms_code|none
+route: local                    # example: cloud|local|human|stop|code_entry|paid_solver
+cloud_outcome: verify_then_reset  # example: verify_then_reset|passed|failed|not_attempted
+cloud_retried_after_reset: false  # example flag
+local_rounds: 2                 # example count of local rounds already used
+local_elapsed_minutes: 6        # example elapsed local minutes
+used_paid_solver: false         # example flag
+paid_solver_approved: false     # example flag
+# Example policy limits hard-coded in the checker (illustrative
+# numbers, comments only -- not evidence fields, not loaded):
+#   max_local_rounds: 3           example cap, embedded challenges
+#   max_local_minutes: 15         example cap, embedded challenges
+#   max_fullpage_local_rounds: 1  example cap, full-page walls
